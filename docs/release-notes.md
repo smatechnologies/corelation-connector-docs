@@ -12,6 +12,16 @@ tags:
 
 ## 26
 
+### 26.0.3
+
+2026 December
+
+#### Bug fixes
+
+:white_check_mark: **CON-2435**: Fixed `SMADeleteKeyStoneFiles` failing or running indefinitely when files matching the mask had no REPORT record in Corelation. These files are now skipped and listed in the job output.
+
+:white_check_mark: **CON-2434**: Fixed the `SSHMacAlgorithms` setting being ignored because it was read under a misspelled key.
+
 ### 26.0.2
 
 2026 August
