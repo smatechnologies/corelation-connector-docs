@@ -22,6 +22,7 @@ release, and the next run documents it. The refresh adds each version it documen
 **Never remove one**: the run would document that release again.
 
 <!-- release-ledger:start -->
+26.0.3
 26.0.2
 26.0.1
 26.0.0
@@ -42,7 +43,7 @@ The automation was installed on 2026-12-18. The newest release in the release no
 **Released but not yet in the release notes.** These are left out of the ledger, so the first run
 documents them, oldest first. The refresh removes each line once it is documented.
 
-- `26.0.3` (26.0.3, 2026-12-15)
+*None. All releases up to 26.0.3 are documented.*
 
 The pages were **not** re-verified against the latest release at install. A full check does
 that, and runs only when someone asks for it (`run-refresh.sh --repo <name> --full`).
@@ -52,14 +53,26 @@ that, and runs only when someone asks for it (`run-refresh.sh --repo <name> --fu
 Rewritten by each weekly full check: doc-impacting changes on `develop` that no release
 contains yet. Early warning for writers, not documentation.
 
-*None recorded yet.*
+2026-12-18: none. `develop` has no commits beyond the 26.0.3 tag.
 
 ## Delta history
 
 Newest first. One entry per release documented: the release, its previous release, the pages
 changed and the tickets behind them, and the tickets judged to have no doc impact.
 
-*None yet.*
+- **2026-12-18: 26.0.3** (previous release 26.0.2).
+  - `docs/execute-keystone-command.md`: CON-2434. `SSHMacAlgorithms` is now applied (it used
+    to be read only under `SSHMacAlgoritms`, which is still read when `SSHMacAlgorithms` is not
+    set). Replaced the "not currently applied" caution with a version note. Corrected the
+    sample configuration to `SSHMacAlgorithms`.
+  - `docs/release-notes.md`: added a `What's new` entry for CON-2435 (`-DeleteUnmatchedFiles`
+    switch in `SMADeleteKeyStoneFiles`). The existing CON-2435 and CON-2434 entries were left
+    as written.
+  - CON-2435 behavior in `SMADeleteKeyStoneFiles` (skipped files, new output headings, the new
+    switch) is on no page: the program's page was removed from the docs by #70. Reported, not
+    written.
+  - No doc impact: CON-3112 (PR vulnerability check in CI), CON-1810 (CODEOWNERS), the version
+    bumps, and the unit tests.
 
 ## Coverage
 
