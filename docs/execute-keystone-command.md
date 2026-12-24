@@ -526,6 +526,8 @@ Newer instances of SSH used by Corelation may not support any of the diffie-hell
 
 :::note
 Starting with version 26.0.3, this setting is applied to the connection. Earlier versions read this setting only under the key `SSHMacAlgoritms`. Starting with version 26.0.3, `SSHMacAlgoritms` is still read when `SSHMacAlgorithms` is not set, so existing configuration files continue to work.
+
+On 26.0.2 and earlier, add `SSHMacAlgoritms` with the same value. `SMADeleteKeyStoneFiles` needs the same two lines in its `[SSH Connection Parameters]` section.
 :::
 
 - **SSHPublicKeyAlgorithms**: The public key algorithms to select from that can be negotiated for the connection.  The supported protocols are shown below.  The specification should be in the form of a comma separated string.
