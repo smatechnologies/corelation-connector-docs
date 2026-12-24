@@ -16,10 +16,6 @@ tags:
 
 2026 December
 
-#### What's new
-
-:eight_spoked_asterisk: **CON-2435**: Added the `-DeleteUnmatchedFiles` switch to `SMADeleteKeyStoneFiles`. When you set it, files that match the filename mask but have no REPORT record in Corelation are also removed from the export directory; the switch is off by default, and with `-OnlyListFiles` these files are listed but nothing is removed.
-
 #### Bug fixes
 
 :white_check_mark: **CON-2435**: Fixed `SMADeleteKeyStoneFiles` failing or running indefinitely when files matching the mask had no REPORT record in Corelation. These files are now skipped and listed in the job output.
